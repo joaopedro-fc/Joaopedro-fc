@@ -1,30 +1,56 @@
-<h1 align="center">Olá, eu sou o João Pedro 👋</h1>
+<div align="center">
 
-<p align="center">
-  Estudante de <b>Inteligência Artificial</b> na UFT · QA na <b>ATI / Governo do Tocantins</b> · Palmas – TO
+<h1>Olá, eu sou o João Pedro 👋</h1>
+
+<b>Estudante de Inteligência Artificial · Analista de QA · Palmas – TO</b>
+
+<p>
+Curso Inteligência Artificial na <b>UFT</b> e trabalho com qualidade de software na <b>ATI / Governo do Tocantins</b>,
+testando os serviços digitais que chegam ao cidadão. Gosto de transformar problemas do dia a dia em ferramentas:
+de agentes que automatizam testes a apps que organizam a rotina.
 </p>
 
-<p align="center">
-  <a href="https://github.com/joaopedro-fc?tab=repositories"><img src="https://img.shields.io/badge/Projetos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Projetos"></a>
-</p>
+<a href="https://github.com/joaopedro-fc?tab=repositories"><img src="https://img.shields.io/badge/Ver_projetos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver projetos"></a>
+
+</div>
 
 ---
 
 ### 🧠 Sobre mim
 
-- 🎓 Bacharelado Interdisciplinar em **Inteligência Artificial** (BIINAR) — UFT, Campus Palmas (previsão: 2029)
-- 💼 Analista de **QA / homologação** na Agência de Tecnologia da Informação do Tocantins (ATI)
-- 🤖 Construindo agentes de teste automatizado para o Portal de Serviços do Estado
+- 🎓 Bacharelado Interdisciplinar em **Inteligência Artificial** (BIINAR) — UFT, Campus Palmas · previsão 2029
+- 💼 **QA / homologação** na Agência de Tecnologia da Informação do Tocantins (ATI)
+- 🌱 Estudando **Machine Learning, LLMs e engenharia de dados**
 - 🧑‍🏫 Extensionista: ensino lógica de programação em **C** para alunos de escolas públicas
 - 🎤 Diretor de eventos do Centro Acadêmico de IA da UFT (SINERG.IA)
 
 ### 🛠️ Tecnologias
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,c,js,html,css,tailwind,git,github,vscode&theme=dark" alt="Tecnologias" />
-</p>
-
-Também trabalho com geração de documentos (ReportLab, python-docx), automação de planilhas (openpyxl, Google Apps Script) e mapas com Leaflet.
+<table align="center">
+  <tr>
+    <th align="center">Linguagens</th>
+    <th align="center">Web</th>
+    <th align="center">Ferramentas</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://skillicons.dev/icons?i=python,c,js&theme=dark" alt="Python, C, JavaScript" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="HTML, CSS, Tailwind" /></td>
+    <td align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" /></td>
+  </tr>
+  <tr>
+    <th align="center" colspan="3">Bibliotecas e automação</th>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">
+      <img src="https://img.shields.io/badge/ReportLab-2B2B2B?style=flat-square&logo=python&logoColor=white" alt="ReportLab" />
+      <img src="https://img.shields.io/badge/python--docx-2B2B2B?style=flat-square&logo=python&logoColor=white" alt="python-docx" />
+      <img src="https://img.shields.io/badge/openpyxl-2B2B2B?style=flat-square&logo=python&logoColor=white" alt="openpyxl" />
+      <img src="https://img.shields.io/badge/Apps_Script-2B2B2B?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
+      <img src="https://img.shields.io/badge/Leaflet-2B2B2B?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
+      <img src="https://img.shields.io/badge/Capacitor-2B2B2B?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
+    </td>
+  </tr>
+</table>
 
 ### 🚀 Projetos em destaque
 
