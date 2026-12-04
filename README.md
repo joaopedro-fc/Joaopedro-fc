@@ -30,6 +30,7 @@ Também trabalho com geração de documentos (ReportLab, python-docx), automaç�
 
 | Projeto | Descrição |
 |---|---|
+| [**SITRIB**](https://github.com/gabriellopes25-ribeiro/projetointegradorUFT) | Projeto Integrador (UFT): sistema de inteligência tributária com ETL, machine learning e LLM com ciclo ReAct · [ver online](https://sitrib-novo.srv2141829.hstgr.cloud/) |
 | [**Meu Dia**](https://github.com/joaopedro-fc/app--meu-dia-) | App Android de rotina diária: agenda, lembretes, finanças e listas |
 | [**Agente de teste — Cartas de Serviço TO**](https://github.com/joaopedro-fc/Agente-de-teste-cartas-de-servi-os-Tocantins-) | Agente automatizado que testa e audita as cartas de serviço do Portal do Governo do Tocantins |
 
