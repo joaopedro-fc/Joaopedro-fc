@@ -1,14 +1,8 @@
 <div align="center">
 
-<h1>Olá, eu sou o João Pedro 👋</h1>
+<img src="apresentacao.png" alt="Olá, eu sou o João Pedro — Estudante de Inteligência Artificial · Analista de QA · Palmas – TO. Curso IA na UFT e trabalho com qualidade de software na ATI / Governo do Tocantins." width="100%" />
 
-<b>Estudante de Inteligência Artificial · Analista de QA · Palmas – TO</b>
-
-<p>
-Curso Inteligência Artificial na <b>UFT</b> e trabalho com qualidade de software na <b>ATI / Governo do Tocantins</b>,
-testando os serviços digitais que chegam ao cidadão. Gosto de transformar problemas do dia a dia em ferramentas:
-de agentes que automatizam testes a apps que organizam a rotina.
-</p>
+<br/><br/>
 
 <a href="https://github.com/joaopedro-fc?tab=repositories"><img src="https://img.shields.io/badge/Ver_projetos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver projetos"></a>
 
