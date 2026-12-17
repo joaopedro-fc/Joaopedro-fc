@@ -8,58 +8,25 @@
 
 </div>
 
----
+<br/>
 
-### 🧠 Sobre mim
+<img src="assets/sobre-mim.png" alt="Sobre mim — BI em Inteligência Artificial na UFT (previsão 2029); QA / homologação na ATI – Governo do Tocantins; estudando Machine Learning, LLMs e engenharia de dados; extensionista ensinando lógica de programação em C em escolas públicas; diretor de comunicações do Centro Acadêmico de IA da UFT (SINERG.IA)." width="100%" />
 
-- 🎓 Bacharelado Interdisciplinar em **Inteligência Artificial** (BIINAR) — UFT, Campus Palmas · previsão 2029
-- 💼 **QA / homologação** na Agência de Tecnologia da Informação do Tocantins (ATI)
-- 🌱 Estudando **Machine Learning, LLMs e engenharia de dados**
-- 🧑‍🏫 Extensionista: ensino lógica de programação em **C** para alunos de escolas públicas
-- 🎤 Diretor de eventos do Centro Acadêmico de IA da UFT (SINERG.IA)
+<img src="assets/tecnologias.png" alt="Tecnologias — Linguagens: Python, C, JavaScript. Web: HTML, CSS, Tailwind. Ferramentas: Git, GitHub, VS Code. Bibliotecas e automação: ReportLab, python-docx, openpyxl, Apps Script, Leaflet, Capacitor." width="100%" />
 
-### 🛠️ Tecnologias
+<img src="assets/projetos.png" alt="Projetos em destaque" width="100%" />
+<a href="https://github.com/gabriellopes25-ribeiro/projetointegradorUFT"><img src="assets/projeto-sitrib.png" alt="SITRIB — Projeto Integrador (UFT): sistema de inteligência tributária com ETL, machine learning e LLM com ciclo ReAct." width="100%" /></a>
+<a href="https://github.com/joaopedro-fc/app--meu-dia-"><img src="assets/projeto-meu-dia.png" alt="Meu Dia — App Android de rotina diária: agenda, lembretes, finanças e listas." width="100%" /></a>
+<a href="https://github.com/joaopedro-fc/Agente-de-teste-cartas-de-servi-os-Tocantins-"><img src="assets/projeto-agente-cartas.png" alt="Agente de teste — Cartas de Serviço TO: agente automatizado que testa e audita as cartas de serviço do Portal do Governo do Tocantins." width="100%" /></a>
 
-<table align="center">
-  <tr>
-    <th align="center">Linguagens</th>
-    <th align="center">Web</th>
-    <th align="center">Ferramentas</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://skillicons.dev/icons?i=python,c,js&theme=dark" alt="Python, C, JavaScript" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="HTML, CSS, Tailwind" /></td>
-    <td align="center"><img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" /></td>
-  </tr>
-  <tr>
-    <th align="center" colspan="3">Bibliotecas e automação</th>
-  </tr>
-  <tr>
-    <td align="center" colspan="3">
-      <img src="https://img.shields.io/badge/ReportLab-2B2B2B?style=flat-square&logo=python&logoColor=white" alt="ReportLab" />
-      <img src="https://img.shields.io/badge/python--docx-2B2B2B?style=flat-square&logo=python&logoColor=white" alt="python-docx" />
-      <img src="https://img.shields.io/badge/openpyxl-2B2B2B?style=flat-square&logo=python&logoColor=white" alt="openpyxl" />
-      <img src="https://img.shields.io/badge/Apps_Script-2B2B2B?style=flat-square&logo=googleappsscript&logoColor=white" alt="Google Apps Script" />
-      <img src="https://img.shields.io/badge/Leaflet-2B2B2B?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet" />
-      <img src="https://img.shields.io/badge/Capacitor-2B2B2B?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor" />
-    </td>
-  </tr>
-</table>
+<p align="center"><a href="https://sitrib-novo.srv2141829.hstgr.cloud/"><img src="https://img.shields.io/badge/SITRIB-demo_online-3fb950?style=for-the-badge&labelColor=0d1117" alt="SITRIB — demo online" /></a></p>
 
-### 🚀 Projetos em destaque
+<img src="assets/conquistas.png" alt="Conquistas — 2º lugar nacional na Olimpíada Brasileira de Tecnologia (OBT) 2024; medalha de bronze na OBBS 2024; menção honrosa na OCQ e na ONHB 2024." width="100%" />
 
-| Projeto | Descrição |
-|---|---|
-| [**SITRIB**](https://github.com/gabriellopes25-ribeiro/projetointegradorUFT) | Projeto Integrador (UFT): sistema de inteligência tributária com ETL, machine learning e LLM com ciclo ReAct · [ver online](https://sitrib-novo.srv2141829.hstgr.cloud/) |
-| [**Meu Dia**](https://github.com/joaopedro-fc/app--meu-dia-) | App Android de rotina diária: agenda, lembretes, finanças e listas |
-| [**Agente de teste — Cartas de Serviço TO**](https://github.com/joaopedro-fc/Agente-de-teste-cartas-de-servi-os-Tocantins-) | Agente automatizado que testa e audita as cartas de serviço do Portal do Governo do Tocantins |
+<img src="assets/contribuicoes.png" alt="Contribuições" width="100%" />
 
-### 🏅 Conquistas
-
-- 🥈 **2º lugar nacional** — Olimpíada Brasileira de Tecnologia (OBT) 2024
-- 🥉 **Medalha de bronze** — OBBS 2024
-- 📜 Menção honrosa — OCQ e ONHB 2024
-
-### 🐍 Contribuições
-
-![Snake animation](https://raw.githubusercontent.com/joaopedro-fc/joaopedro-fc/output/github-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaopedro-fc/joaopedro-fc/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joaopedro-fc/joaopedro-fc/output/github-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/joaopedro-fc/joaopedro-fc/output/github-snake-dark.svg" width="100%" />
+</picture>
