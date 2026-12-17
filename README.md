@@ -4,6 +4,7 @@
 
 <br/><br/>
 
+<a href="https://joaopedro-fc.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-joaopedro--fc.github.io-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Portfólio — joaopedro-fc.github.io"></a>
 <a href="https://github.com/joaopedro-fc?tab=repositories"><img src="https://img.shields.io/badge/Ver_projetos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver projetos"></a>
 
 </div>
